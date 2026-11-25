@@ -222,5 +222,8 @@
     <ClCompile Include="Easy\872_Leaf-SimilarTrees.cpp">
       <Filter>來源檔案</Filter>
     </ClCompile>
+    <ClCompile Include="Medium\437_PathSumIII.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
