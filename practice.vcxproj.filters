@@ -225,5 +225,11 @@
     <ClCompile Include="Medium\437_PathSumIII.cpp">
       <Filter>來源檔案</Filter>
     </ClCompile>
+    <ClCompile Include="Medium\1372_LongestZigZagPathinaBinaryTree.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="Easy\3360_StoneRemovalGame.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
