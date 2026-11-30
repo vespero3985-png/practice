@@ -234,5 +234,8 @@
     <ClCompile Include="Medium\236_LowestCommonAncestorofaBinaryTree.cpp">
       <Filter>來源檔案</Filter>
     </ClCompile>
+    <ClCompile Include="Medium\199_BinaryTreeRightSideView.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
