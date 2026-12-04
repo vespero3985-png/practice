@@ -4,6 +4,6 @@ Save my practice code to LeetCode.
 
 | Easy  | Medium | Hard  | Total |
 | :---: | :----: | :---: | :---: |
-| 33    | 33     | 2     | 68    |
+| 35    | 38     | 2     | 75    |
 
-The table was updated on 2026/11/26.
+The table was updated on 2026/12/04.
