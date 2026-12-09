@@ -258,5 +258,8 @@
     <ClCompile Include="Easy\374_GuessNumberHigherorLower.cpp">
       <Filter>來源檔案</Filter>
     </ClCompile>
+    <ClCompile Include="Medium\1466_ReorderRoutestoMakeAllPathsLeadtotheCityZero.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
