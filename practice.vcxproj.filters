@@ -261,5 +261,8 @@
     <ClCompile Include="Medium\1466_ReorderRoutestoMakeAllPathsLeadtotheCityZero.cpp">
       <Filter>來源檔案</Filter>
     </ClCompile>
+    <ClCompile Include="Easy\338_CountingBits.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
