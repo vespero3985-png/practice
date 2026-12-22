@@ -267,5 +267,8 @@
     <ClCompile Include="Easy\136_SingleNumber.cpp">
       <Filter>來源檔案</Filter>
     </ClCompile>
+    <ClCompile Include="Easy\3545_MinimumDeletionsforAtMostKDistinctCharacters.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
